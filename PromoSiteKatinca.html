@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kitanica - Premium Gear</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #111;
+            color: #fff;
+        }
+
+        header {
+            background: #000;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            background: #1a1a1a;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 10px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero {
+            height: 80vh;
+            background: url('https://images.unsplash.com/photo-1520975916090-3105956dac38') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 3em;
+            background: rgba(0,0,0,0.6);
+            padding: 20px;
+        }
+
+        .section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: #1a1a1a;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #000;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>KITANICA</h1>
+    <p>Built for durability. Designed for performance.</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#products">Products</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Engineered Apparel for Extreme Conditions</h2>
+</section>
+
+<section id="products" class="section">
+    <h2>Our Products</h2>
+    <div class="products">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f" alt="Jacket">
+            <h3>Tactical Jacket</h3>
+            <p>Rugged, weather-resistant, and built to last.</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1520975922203-b9f9c5cce0b3" alt="Pants">
+            <h3>Combat Pants</h3>
+            <p>Maximum mobility with reinforced durability.</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1520975869017-1b5d6c71c3d9" alt="Backpack">
+            <h3>Field Backpack</h3>
+            <p>Carry everything you need, anywhere.</p>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="section">
+    <h2>About Kitanica</h2>
+    <p>Kitanica creates premium tactical and outdoor gear designed for those who demand the best. Built with innovation, durability, and performance in mind.</p>
+</section>
+
+<section id="contact" class="section">
+    <h2>Contact</h2>
+    <p>Email: info@kitanica.com</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 Kitanica. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
